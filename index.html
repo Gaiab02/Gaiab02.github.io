@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaia Borghi — Robotics &amp; Computer Vision</title>
+  <meta name="description" content="Gaia Borghi — PhD student at IIT working on visual SLAM in dynamic and changing environments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="topbar">
+  <a class="brand" href="#top">Gaia Borghi</a>
+  <nav>
+    <a href="#research">Research</a>
+    <a href="#experience">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Robotics · Computer Vision · SLAM</p>
+      <h1>Gaia Borghi</h1>
+      <p class="lead">
+        I work on <strong>visual SLAM in dynamic and changing environments</strong>,
+        focusing on how robots can perceive and map scenes containing people, moving objects, and surroundings that evolve over time.
+      </p>
+      <p>
+        I recently started my PhD at the
+        <a href="https://dls.iit.it/" target="_blank" rel="noopener">Dynamic Legged Systems Lab</a>,
+        Istituto Italiano di Tecnologia (IIT), Genova, Italy.
+      </p>
+      <div class="links">
+        <!-- <a class="btn" href="images/Borghi_CV.pdf">CV</a>                                                        -->
+        <a class="btn" href="https://www.linkedin.com/in/gaia-borghi-6b64ba305/" target="_blank" rel="noopener">LinkedIn</a> 
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="images/Screenshot from 2026-11-27 17-18-57.png" alt="Portrait of Gaia Borghi" onerror="this.remove()">
+      <span class="initials">GB</span>
+    </figure>
+  </section>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <section id="research">
+    <h2>Research</h2>
+    <p class="section-intro">
+      Most SLAM systems assume the world holds still. However, robots operating in real-world settings must deal with objects 
+      that move, disappear, and reappear, as well as environments that evolve over time. I am interested in developing methods 
+      that enable robots to maintain accurate localization and reliable, up-to-date maps despite these changes.
+    </p>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li>
+        <span class="when">2026 – present</span>
+        <div>
+          <h3>PhD student, Dynamic Legged Systems Lab, IIT</h3>
+          <p>SLAM in dynamic and changing environments. <!-- TODO (optional): programme, supervisors --></p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024-2026</span>
+        <div>
+          <h3>M.Sc.: Robotics Engineering, Aalborg university</h3>
+          <p>Thesis: lass-Agnostic Object-Aware Real-Time vSLAM for Dynamic Environments</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2021-2024</span>
+        <div>
+          <h3>B.Sc.: Automation Engineering, Politecnico di Milano</h3>
+        </div>
+      </li>
+    </ul>
+
+    <h3 class="sub">Platforms &amp; tools I've worked with</h3>
+    <ul class="chips">
+      <li>Visual SLAM</li><li>3D Gaussian Splatting</li><li>Panoptic segmentation</li><li>C++ / Python</li>
+    </ul>
+  </section>
+
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="mono">gaia.borghi@iit.it · Istituto Italiano di Tecnologia, Genova, Italy</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Gaia Borghi</p>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
